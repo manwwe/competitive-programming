@@ -141,6 +141,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [1732. Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Arrays / Prefix Sum | [C++](leetcode/1732-find_the_highest_altitude.cpp) |
 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Strings | [C++](leetcode/1768-merge_strings_alternately.cpp) |
 | [1926. Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | Graph / BFS / Matrix | [C++](leetcode/1926-nearest_exit_from_entrance_in_maze.cpp) |
+| [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Graph / Union Find | [C++](leetcode/2076-process_restricted_friend_requests.cpp) |
 | [2089. Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Arrays / Counting | [C++](leetcode/2089-find_target_indices_after_sorting_array.cpp) |
 | [2095. Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Linked List / Two Pointers | [C++](leetcode/2095-delete_midlle_node.cpp) |
 | [2124. Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [C++](leetcode/2124-check_if_all_as_appears_before_all_bs.cpp) |
