@@ -183,6 +183,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [3789. Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Math / Greedy | [C++](leetcode/3789-minimum_cost_to_acquire_required_items.cpp) |
 | [3841. Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | Tree / Heavy-Light Decomposition / Fenwick Tree / Bit Manipulation | [C++](leetcode/3841-palindromic_path_queries_in_a_tree.cpp) |
 | [3863. Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | Strings / Greedy | [C++](leetcode/3863-minimum_operations_to_sort_a_string.cpp) |
+| [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Strings / Two Pointers | [C++](leetcode/3884-first_matching_character_from_both_ends.cpp) |
 | [3886. Sum of Sortable Integers](https://leetcode.com/problems/sum-of-sortable-integers/) | Arrays / Sorting / Enumeration | [C++](leetcode/3886-sum_of_sortable_integers.cpp) |
 | [3934. Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Arrays / Suffix Array / LCP | [C++](leetcode/3934-smallest_unique_subarray.cpp) |
 | [3942. Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | Arrays / Math | [C++](leetcode/3942-minimum_operations_to_sort_a_permutation.cpp) |
