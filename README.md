@@ -153,6 +153,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [2124. Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [C++](leetcode/2124-check_if_all_as_appears_before_all_bs.cpp) |
 | [2215. Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | Arrays / Hash Set | [C++](leetcode/2215-find_the_difference_of_two_arrays.cpp) |
 | [2243. Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Strings / Simulation | [C++](leetcode/2243-calculate_digit_sum_of_a_string.cpp) |
+| [2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Arrays / Prefix Sum | [C++](leetcode/2256-minimum_average_difference.cpp) |
 | [2300. Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Arrays / Sorting / Binary Search | [C++](leetcode/2300-successful_pairs_of_spells_and_potions.cpp) |
 | [2333. Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | Arrays / Binary Search / Greedy | [C++](leetcode/2333-minimum_sum_of_squared_diff.cpp) |
 | [2336. Smallest Number in Infinite Set](https://leetcode.com/problems/smallest-number-in-infinite-set/) | Heap / Hash Set / Design | [C++](leetcode/2336-smallest_number_in_infinite_set.cpp) |
