@@ -155,6 +155,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [2243. Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Strings / Simulation | [C++](leetcode/2243-calculate_digit_sum_of_a_string.cpp) |
 | [2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Arrays / Prefix Sum | [C++](leetcode/2256-minimum_average_difference.cpp) |
 | [2300. Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Arrays / Sorting / Binary Search | [C++](leetcode/2300-successful_pairs_of_spells_and_potions.cpp) |
+| [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Strings / Hash Table / String Matching | [C++](leetcode/2301-match_substring_after_replacement.cpp) |
 | [2333. Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | Arrays / Binary Search / Greedy | [C++](leetcode/2333-minimum_sum_of_squared_diff.cpp) |
 | [2336. Smallest Number in Infinite Set](https://leetcode.com/problems/smallest-number-in-infinite-set/) | Heap / Hash Set / Design | [C++](leetcode/2336-smallest_number_in_infinite_set.cpp) |
 | [2352. Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | Matrices / Enumeration | [C++](leetcode/2352-equal_row_and_column_pairs.cpp) |
