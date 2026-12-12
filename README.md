@@ -185,6 +185,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [3644. Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | Arrays / Bit Manipulation | [C++](leetcode/3644-maximum_k_to_sort_a_permutation.cpp) |
 | [3693. Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Arrays / Dynamic Programming | [C++](leetcode/3693-climbing_stairs_ii.cpp) |
 | [3727. Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | Arrays / Sorting / Greedy | [C++](leetcode/3727-maximum_alternating_sum_of_squares.cpp) |
+| [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Arrays / Math / Greedy | [C++](leetcode/3732-maximum_product_of_three_elements_after_one_replacement.cpp) |
 | [3736. Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Arrays / Math | [C++](leetcode/3736-minimum_moves_to_equal_array_elements_iii.cpp) |
 | [3789. Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Math / Greedy | [C++](leetcode/3789-minimum_cost_to_acquire_required_items.cpp) |
 | [3841. Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | Tree / Heavy-Light Decomposition / Fenwick Tree / Bit Manipulation | [C++](leetcode/3841-palindromic_path_queries_in_a_tree.cpp) |
