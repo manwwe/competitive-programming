@@ -144,6 +144,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/) | Strings / Counting / Sorting | [C++](leetcode/1657-determine_if_two_string_are_close.cpp) |
 | [1732. Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Arrays / Prefix Sum | [C++](leetcode/1732-find_the_highest_altitude.cpp) |
 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Strings | [C++](leetcode/1768-merge_strings_alternately.cpp) |
+| [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | [C++](leetcode/1844-replace_all_digits_with_characters.cpp) |
 | [1926. Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | Graph / BFS / Matrix | [C++](leetcode/1926-nearest_exit_from_entrance_in_maze.cpp) |
 | [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Graph / Union Find | [C++](leetcode/2076-process_restricted_friend_requests.cpp) |
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Strings / Greedy | [C++](leetcode/2086-minimum_number_of_food_buckets_to_feed_the_hamsters.cpp) |
