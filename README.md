@@ -146,6 +146,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Strings | [C++](leetcode/1768-merge_strings_alternately.cpp) |
 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | [C++](leetcode/1844-replace_all_digits_with_characters.cpp) |
 | [1926. Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | Graph / BFS / Matrix | [C++](leetcode/1926-nearest_exit_from_entrance_in_maze.cpp) |
+| [1992. Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Matrix / Arrays | [C++](leetcode/1992-find_all_groups_of_farmland.cpp) |
 | [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Graph / Union Find | [C++](leetcode/2076-process_restricted_friend_requests.cpp) |
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Strings / Greedy | [C++](leetcode/2086-minimum_number_of_food_buckets_to_feed_the_hamsters.cpp) |
 | [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Matrix / Dynamic Programming | [C++](leetcode/2088-count_fertile_pyramids_in_a_land.cpp) |
