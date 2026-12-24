@@ -81,6 +81,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Arrays / Prefix Product | [C++](leetcode/0238-product_of_array_except_self.cpp) |
 | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings / Counting | [C++](leetcode/0242-valid_anagram.cpp) |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Arrays / Two Pointers | [C++](leetcode/0283-move_zeroes.cpp) |
+| [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math / Perfect Squares | [C++](leetcode/0319-bulb_switcher.cpp) |
 | [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Linked List / Two Pointers | [C++](leetcode/0328-odd_even_linked_list.cpp) |
 | [334. Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Arrays / Greedy | [C++](leetcode/0334-increasing_triplet_subsequence.cpp) |
 | [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Bit Manipulation / Dynamic Programming | [C++](leetcode/0338-counting_bits.cpp) |
