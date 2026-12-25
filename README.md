@@ -102,6 +102,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [605. Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Arrays / Greedy | [C++](leetcode/0605-can_place_flowers.cpp) |
 | [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Arrays / Sliding Window | [C++](leetcode/0643-maximum_average_subarray.cpp) |
 | [649. Dota2 Senate](https://leetcode.com/problems/dota2-senate/) | Queue / Greedy / Simulation | [C++](leetcode/0649-dota2_senate.cpp) |
+| [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Math / Bit Manipulation | [C++](leetcode/0672-bulb_switcher_ii.cpp) |
 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Strings / Greedy | [C++](leetcode/0678-valid_parenthesis_string.cpp) |
 | [700. Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Binary Search Tree | [C++](leetcode/0700-search_in_a_binary_search_tree.cpp) |
 | [714. Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | Arrays / Dynamic Programming | [C++](leetcode/0714-best_time_to_buy_and_sell_stock_with_transaction_fee.cpp) |
