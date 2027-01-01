@@ -80,6 +80,7 @@ I'm solving beginner problems and gradually increasing the difficulty as I becom
 | [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Binary Tree / DFS | [C++](leetcode/0236-lowest_common_ancestor_binary_tree.cpp) |
 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Arrays / Prefix Product | [C++](leetcode/0238-product_of_array_except_self.cpp) |
 | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings / Counting | [C++](leetcode/0242-valid_anagram.cpp) |
+| [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Binary Search | [C++](leetcode/0278-first_bad_version.cpp) |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Arrays / Two Pointers | [C++](leetcode/0283-move_zeroes.cpp) |
 | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math / Perfect Squares | [C++](leetcode/0319-bulb_switcher.cpp) |
 | [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Linked List / Two Pointers | [C++](leetcode/0328-odd_even_linked_list.cpp) |
